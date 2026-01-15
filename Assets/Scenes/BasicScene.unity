@@ -1120,6 +1120,10 @@ PrefabInstance:
       propertyPath: m_MovementType
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3303419236249761048, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
+      propertyPath: m_InteractionLayers.m_Bits
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 6717937879674294374, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
       propertyPath: m_Axis.x
       value: 1
@@ -1138,7 +1142,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7866069409560254270, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
       propertyPath: m_InteractionLayers.m_Bits
-      value: 2147483648
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7866069409560254270, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.size

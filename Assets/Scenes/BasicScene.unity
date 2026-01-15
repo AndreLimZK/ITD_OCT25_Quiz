@@ -1072,6 +1072,10 @@ PrefabInstance:
       propertyPath: m_LinearLimit.limit
       value: 0.4
       objectReference: {fileID: 0}
+    - target: {fileID: 2716986592363901331, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2784399016960976598, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1110,6 +1114,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2784399016960976598, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3303419236249761048, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
+      propertyPath: m_MovementType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6717937879674294374, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}

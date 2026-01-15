@@ -1068,6 +1068,10 @@ PrefabInstance:
       propertyPath: m_ZMotion
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2484142300621818608, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
+      propertyPath: m_LinearLimit.limit
+      value: 0.4
+      objectReference: {fileID: 0}
     - target: {fileID: 2784399016960976598, guid: 9d62963d9bd084ca5a083df700c9ee70, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
